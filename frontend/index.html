@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="好好做飯 - 根據現有食材推薦可製作的台灣家常料理">
+    <title>好好做飯 - 智能食譜推薦</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <i class="bi bi-egg-fried"></i> 好好做飯
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#"><i class="bi bi-house"></i> 首頁</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#ingredients"><i class="bi bi-basket"></i> 選擇食材</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#recipes"><i class="bi bi-book"></i> 推薦料理</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container-fluid mt-4">
+        <div class="row">
+            <!-- Left Sidebar: Ingredients Selection -->
+            <div class="col-lg-4 col-md-12 mb-4" id="ingredients">
+                <div class="card shadow-sm">
+                    <div class="card-header bg-success text-white">
+                        <h5 class="mb-0">
+                            <i class="bi bi-check2-square"></i> 選擇食材
+                        </h5>
+                    </div>
+                    <div class="card-body">
+                        <!-- Selected Ingredients Summary -->
+                        <div class="alert alert-info" role="alert">
+                            <strong>已選擇：</strong>
+                            <span id="selected-count">0</span> 種食材
+                            <button class="btn btn-sm btn-outline-danger float-end" id="clear-all">
+                                <i class="bi bi-x-circle"></i> 清除所有
+                            </button>
+                        </div>
+
+                        <!-- Selected Ingredients Tags -->
+                        <div id="selected-tags" class="mb-3"></div>
+
+                        <!-- Loading Spinner -->
+                        <div id="ingredients-loading" class="text-center py-5">
+                            <div class="spinner-border text-primary" role="status">
+                                <span class="visually-hidden">載入中...</span>
+                            </div>
+                            <p class="mt-2">載入食材中...</p>
+                        </div>
+
+                        <!-- Ingredients Accordion -->
+                        <div class="accordion" id="ingredientsAccordion" style="display: none;">
+                            <!-- 蔬菜類 -->
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#vegetables">
+                                        <i class="bi bi-flower1 text-success"></i> <strong class="ms-2">蔬菜類</strong>
+                                    </button>
+                                </h2>
+                                <div id="vegetables" class="accordion-collapse collapse show" data-bs-parent="#ingredientsAccordion">
+                                    <div class="accordion-body" id="vegetables-list"></div>
+                                </div>
+                            </div>
+
+                            <!-- 肉類 -->
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#meat">
+                                        <i class="bi bi-egg-fried text-danger"></i> <strong class="ms-2">肉類</strong>
+                                    </button>
+                                </h2>
+                                <div id="meat" class="accordion-collapse collapse" data-bs-parent="#ingredientsAccordion">
+                                    <div class="accordion-body" id="meat-list"></div>
+                                </div>
+                            </div>
+
+                            <!-- 海鮮類 -->
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#seafood">
+                                        <i class="bi bi-water text-primary"></i> <strong class="ms-2">海鮮類</strong>
+                                    </button>
+                                </h2>
+                                <div id="seafood" class="accordion-collapse collapse" data-bs-parent="#ingredientsAccordion">
+                                    <div class="accordion-body" id="seafood-list"></div>
+                                </div>
+                            </div>
+
+                            <!-- 調味料 -->
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#seasonings">
+                                        <i class="bi bi-droplet text-warning"></i> <strong class="ms-2">調味料</strong>
+                                    </button>
+                                </h2>
+                                <div id="seasonings" class="accordion-collapse collapse" data-bs-parent="#ingredientsAccordion">
+                                    <div class="accordion-body" id="seasonings-list"></div>
+                                </div>
+                            </div>
+
+                            <!-- 主食 -->
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#staples">
+                                        <i class="bi bi-bowl text-secondary"></i> <strong class="ms-2">主食</strong>
+                                    </button>
+                                </h2>
+                                <div id="staples" class="accordion-collapse collapse" data-bs-parent="#ingredientsAccordion">
+                                    <div class="accordion-body" id="staples-list"></div>
+                                </div>
+                            </div>
+
+                            <!-- 其他 -->
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#others">
+                                        <i class="bi bi-three-dots text-info"></i> <strong class="ms-2">其他</strong>
+                                    </button>
+                                </h2>
+                                <div id="others" class="accordion-collapse collapse" data-bs-parent="#ingredientsAccordion">
+                                    <div class="accordion-body" id="others-list"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Search Button -->
+                        <div class="d-grid gap-2 mt-3">
+                            <button class="btn btn-primary btn-lg" id="search-recipes">
+                                <i class="bi bi-search"></i> 搜尋可煮的料理
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Content: Recipe Results -->
+            <div class="col-lg-8 col-md-12" id="recipes">
+                <div class="card shadow-sm">
+                    <div class="card-header bg-primary text-white">
+                        <h5 class="mb-0">
+                            <i class="bi bi-book"></i> 推薦料理
+                        </h5>
+                    </div>
+                    <div class="card-body">
+                        <!-- Welcome Message -->
+                        <div id="welcome-message" class="text-center py-5">
+                            <i class="bi bi-egg-fried" style="font-size: 4rem; color: #ffc107;"></i>
+                            <h3 class="mt-3">歡迎使用好好做飯！</h3>
+                            <p class="text-muted">請在左側選擇您擁有的食材，然後點擊「搜尋可煮的料理」按鈕</p>
+                        </div>
+
+                        <!-- Loading Spinner -->
+                        <div id="recipes-loading" class="text-center py-5" style="display: none;">
+                            <div class="spinner-border text-primary" role="status">
+                                <span class="visually-hidden">搜尋中...</span>
+                            </div>
+                            <p class="mt-2">正在搜尋料理...</p>
+                        </div>
+
+                        <!-- No Results Message -->
+                        <div id="no-results" class="text-center py-5" style="display: none;">
+                            <i class="bi bi-emoji-frown" style="font-size: 3rem; color: #6c757d;"></i>
+                            <h4 class="mt-3">找不到可製作的料理</h4>
+                            <p class="text-muted">試試看選擇更多食材，或降低搜尋條件</p>
+                        </div>
+
+                        <!-- Search Results -->
+                        <div id="search-results" style="display: none;">
+                            <!-- Exact Matches -->
+                            <div id="exact-matches-section">
+                                <h4 class="mb-3">
+                                    <span class="badge bg-success">
+                                        <i class="bi bi-check-circle"></i> 完全匹配
+                                    </span>
+                                    <span class="badge bg-secondary" id="exact-count">0</span>
+                                </h4>
+                                <div class="row" id="exact-matches"></div>
+                            </div>
+
+                            <!-- Partial Matches -->
+                            <div id="partial-matches-section" class="mt-4">
+                                <h4 class="mb-3">
+                                    <span class="badge bg-warning text-dark">
+                                        <i class="bi bi-dash-circle"></i> 部分匹配
+                                    </span>
+                                    <span class="badge bg-secondary" id="partial-count">0</span>
+                                </h4>
+                                <div class="row" id="partial-matches"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Recipe Detail Modal -->
+    <div class="modal fade" id="recipeModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title" id="recipeModalLabel">
+                        <i class="bi bi-book"></i> <span id="recipe-name"></span>
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <!-- Loading -->
+                    <div id="recipe-loading" class="text-center py-5">
+                        <div class="spinner-border text-primary" role="status">
+                            <span class="visually-hidden">載入中...</span>
+                        </div>
+                    </div>
+
+                    <!-- Recipe Content -->
+                    <div id="recipe-content" style="display: none;">
+                        <!-- Recipe Info -->
+                        <div class="row mb-3">
+                            <div class="col-md-4">
+                                <span class="badge bg-info">
+                                    <i class="bi bi-speedometer2"></i>
+                                    難度：<span id="recipe-difficulty"></span>
+                                </span>
+                            </div>
+                            <div class="col-md-4">
+                                <span class="badge bg-warning text-dark">
+                                    <i class="bi bi-clock"></i>
+                                    <span id="recipe-time"></span> 分鐘
+                                </span>
+                            </div>
+                            <div class="col-md-4">
+                                <span class="badge bg-secondary">
+                                    <i class="bi bi-people"></i>
+                                    <span id="recipe-servings"></span> 人份
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Description -->
+                        <div class="alert alert-light" id="recipe-description-container">
+                            <p id="recipe-description" class="mb-0"></p>
+                        </div>
+
+                        <!-- YouTube Video -->
+                        <div id="youtube-container" class="mb-4">
+                            <h6><i class="bi bi-play-circle"></i> 教學影片</h6>
+                            <div class="ratio ratio-16x9">
+                                <iframe id="youtube-iframe" src="" allowfullscreen></iframe>
+                            </div>
+                        </div>
+
+                        <!-- Ingredients -->
+                        <h6><i class="bi bi-basket"></i> 所需食材</h6>
+                        <div class="table-responsive mb-4">
+                            <table class="table table-striped table-hover">
+                                <thead class="table-primary">
+                                    <tr>
+                                        <th>食材</th>
+                                        <th>數量</th>
+                                        <th>必需</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="recipe-ingredients"></tbody>
+                            </table>
+                        </div>
+
+                        <!-- Steps -->
+                        <h6><i class="bi bi-list-ol"></i> 烹飪步驟</h6>
+                        <ol class="list-group list-group-numbered" id="recipe-steps"></ol>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">關閉</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-light text-center text-muted py-3 mt-5">
+        <div class="container">
+            <p class="mb-0">
+                <i class="bi bi-heart-fill text-danger"></i>
+                好好做飯 - 讓烹飪變得簡單又有趣
+            </p>
+            <small>使用 FastAPI + Bootstrap 5 開發</small>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/app.js"></script>
+</body>
+</html>

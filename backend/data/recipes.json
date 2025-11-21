@@ -1,0 +1,485 @@
+[
+  {
+    "name": "三杯雞",
+    "description": "經典台灣料理，以醬油、米酒、香油各一杯烹調，香氣濃郁",
+    "difficulty": "中等",
+    "cooking_time": 30,
+    "servings": 3,
+    "steps": [
+      "雞腿切塊，備用",
+      "蒜頭拍扁、薑切片、辣椒切段",
+      "熱鍋下油，爆香薑片和蒜頭",
+      "加入雞肉煎至微焦",
+      "倒入醬油、米酒、香油各一杯",
+      "加入辣椒，轉小火燜煮約 15 分鐘",
+      "最後加入九層塔拌炒即完成"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=example1",
+    "image_url": null,
+    "ingredients": [
+      {"name": "雞腿", "amount": "2隻", "is_required": true},
+      {"name": "蒜頭", "amount": "1頭", "is_required": true},
+      {"name": "薑", "amount": "30g", "is_required": true},
+      {"name": "九層塔", "amount": "適量", "is_required": true},
+      {"name": "辣椒", "amount": "2根", "is_required": false},
+      {"name": "醬油", "amount": "1杯", "is_required": true},
+      {"name": "米酒", "amount": "1杯", "is_required": true},
+      {"name": "香油", "amount": "1杯", "is_required": true}
+    ]
+  },
+  {
+    "name": "番茄炒蛋",
+    "description": "簡單快速的家常菜，酸甜開胃",
+    "difficulty": "簡單",
+    "cooking_time": 10,
+    "servings": 2,
+    "steps": [
+      "番茄切塊，雞蛋打散",
+      "熱鍋下油，倒入蛋液炒至半熟，盛起",
+      "同鍋加少許油，放入番茄翻炒",
+      "加入糖和少許鹽調味",
+      "將炒蛋倒回鍋中拌勻即完成"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=example2",
+    "image_url": null,
+    "ingredients": [
+      {"name": "番茄", "amount": "3顆", "is_required": true},
+      {"name": "雞蛋", "amount": "4顆", "is_required": true},
+      {"name": "蔥", "amount": "適量", "is_required": false},
+      {"name": "糖", "amount": "1茶匙", "is_required": true},
+      {"name": "鹽", "amount": "少許", "is_required": true}
+    ]
+  },
+  {
+    "name": "麻婆豆腐",
+    "description": "經典川菜，麻辣香濃，下飯好料",
+    "difficulty": "中等",
+    "cooking_time": 20,
+    "servings": 3,
+    "steps": [
+      "豆腐切塊，用鹽水汆燙備用",
+      "蔥蒜切末",
+      "熱鍋下油，炒香豬絞肉至變色",
+      "加入蔥蒜末和辣豆瓣醬爆香",
+      "倒入水煮滾，放入豆腐",
+      "加入醬油調味，燜煮 5 分鐘",
+      "用太白粉水勾芡，撒上蔥花即完成"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=example3",
+    "image_url": null,
+    "ingredients": [
+      {"name": "豆腐", "amount": "1盒", "is_required": true},
+      {"name": "豬絞肉", "amount": "150g", "is_required": true},
+      {"name": "辣豆瓣醬", "amount": "2大匙", "is_required": true},
+      {"name": "蔥", "amount": "2根", "is_required": true},
+      {"name": "蒜頭", "amount": "3瓣", "is_required": true},
+      {"name": "醬油", "amount": "1大匙", "is_required": true},
+      {"name": "太白粉", "amount": "1大匙", "is_required": true}
+    ]
+  },
+  {
+    "name": "宮保雞丁",
+    "description": "酸甜辣兼具的經典料理，花生增添口感",
+    "difficulty": "中等",
+    "cooking_time": 25,
+    "servings": 3,
+    "steps": [
+      "雞胸肉切丁，加米酒和太白粉醃製 10 分鐘",
+      "蔥切段、蒜切片、辣椒切段",
+      "熱鍋下油，炒香蔥蒜辣椒",
+      "加入雞丁炒至變色",
+      "倒入醬油、糖、醋調味",
+      "最後加入花生拌炒即完成"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=example4",
+    "image_url": null,
+    "ingredients": [
+      {"name": "雞胸肉", "amount": "300g", "is_required": true},
+      {"name": "花生", "amount": "100g", "is_required": true},
+      {"name": "辣椒", "amount": "3根", "is_required": true},
+      {"name": "蔥", "amount": "2根", "is_required": true},
+      {"name": "蒜頭", "amount": "4瓣", "is_required": true},
+      {"name": "醬油", "amount": "2大匙", "is_required": true},
+      {"name": "米酒", "amount": "1大匙", "is_required": true},
+      {"name": "糖", "amount": "1大匙", "is_required": true},
+      {"name": "白醋", "amount": "1大匙", "is_required": true},
+      {"name": "太白粉", "amount": "1大匙", "is_required": true}
+    ]
+  },
+  {
+    "name": "蒜泥白肉",
+    "description": "夏日開胃菜，蒜香濃郁，肉質軟嫩",
+    "difficulty": "簡單",
+    "cooking_time": 40,
+    "servings": 4,
+    "steps": [
+      "五花肉整塊放入冷水，加薑片和蔥煮滾",
+      "轉小火煮約 30 分鐘至熟透",
+      "取出放涼後切薄片",
+      "蒜頭搗成泥，加入醬油和香油調成蒜泥醬",
+      "將白肉片排盤，淋上蒜泥醬即完成"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=example5",
+    "image_url": null,
+    "ingredients": [
+      {"name": "豬五花肉", "amount": "500g", "is_required": true},
+      {"name": "蒜頭", "amount": "1頭", "is_required": true},
+      {"name": "薑", "amount": "20g", "is_required": true},
+      {"name": "蔥", "amount": "2根", "is_required": true},
+      {"name": "醬油", "amount": "3大匙", "is_required": true},
+      {"name": "香油", "amount": "1大匙", "is_required": true}
+    ]
+  },
+  {
+    "name": "炒空心菜",
+    "description": "快炒青菜，蒜香十足，是台灣熱炒店必點",
+    "difficulty": "簡單",
+    "cooking_time": 5,
+    "servings": 2,
+    "steps": [
+      "空心菜洗淨瀝乾，切段",
+      "蒜頭切末、辣椒切段",
+      "熱鍋下油，大火爆香蒜末和辣椒",
+      "加入空心菜快速翻炒",
+      "加鹽調味，炒至菜軟即完成"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=example6",
+    "image_url": null,
+    "ingredients": [
+      {"name": "空心菜", "amount": "1把", "is_required": true},
+      {"name": "蒜頭", "amount": "5瓣", "is_required": true},
+      {"name": "辣椒", "amount": "1根", "is_required": false},
+      {"name": "鹽", "amount": "適量", "is_required": true}
+    ]
+  },
+  {
+    "name": "糖醋排骨",
+    "description": "酸甜可口，外酥內嫩，大人小孩都愛",
+    "difficulty": "中等",
+    "cooking_time": 35,
+    "servings": 3,
+    "steps": [
+      "豬排切塊，用醬油和米酒醃製 15 分鐘",
+      "排骨裹上太白粉",
+      "熱油鍋，將排骨炸至金黃酥脆，撈起瀝油",
+      "另起鍋，放入番茄醬、糖、醋和少許水煮滾",
+      "加入炸好的排骨拌炒至收汁即完成"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=example7",
+    "image_url": null,
+    "ingredients": [
+      {"name": "豬排", "amount": "500g", "is_required": true},
+      {"name": "番茄醬", "amount": "4大匙", "is_required": true},
+      {"name": "糖", "amount": "3大匙", "is_required": true},
+      {"name": "白醋", "amount": "2大匙", "is_required": true},
+      {"name": "醬油", "amount": "1大匙", "is_required": true},
+      {"name": "米酒", "amount": "1大匙", "is_required": true},
+      {"name": "太白粉", "amount": "適量", "is_required": true}
+    ]
+  },
+  {
+    "name": "蔥爆牛肉",
+    "description": "快炒料理，牛肉嫩滑，蔥香撲鼻",
+    "difficulty": "簡單",
+    "cooking_time": 15,
+    "servings": 2,
+    "steps": [
+      "牛肉片用醬油、米酒、太白粉醃製 10 分鐘",
+      "蔥切段",
+      "熱鍋下油，大火快炒牛肉至變色，盛起",
+      "同鍋加少許油，炒香蔥段",
+      "將牛肉倒回鍋中快速拌炒即完成"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=example8",
+    "image_url": null,
+    "ingredients": [
+      {"name": "牛肉片", "amount": "300g", "is_required": true},
+      {"name": "蔥", "amount": "4根", "is_required": true},
+      {"name": "醬油", "amount": "2大匙", "is_required": true},
+      {"name": "米酒", "amount": "1大匙", "is_required": true},
+      {"name": "太白粉", "amount": "1茶匙", "is_required": true}
+    ]
+  },
+  {
+    "name": "蚵仔煎",
+    "description": "台灣夜市經典小吃，外酥內Q，鮮味十足",
+    "difficulty": "中等",
+    "cooking_time": 15,
+    "servings": 2,
+    "steps": [
+      "蚵仔洗淨瀝乾",
+      "太白粉加水調成粉漿",
+      "熱鍋下油，放入蚵仔煎至半熟",
+      "倒入粉漿，打入雞蛋",
+      "放上青江菜，煎至兩面金黃",
+      "淋上甜辣醬即完成"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=example9",
+    "image_url": null,
+    "ingredients": [
+      {"name": "蚵仔", "amount": "200g", "is_required": true},
+      {"name": "雞蛋", "amount": "2顆", "is_required": true},
+      {"name": "太白粉", "amount": "100g", "is_required": true},
+      {"name": "青江菜", "amount": "適量", "is_required": true}
+    ]
+  },
+  {
+    "name": "魚香茄子",
+    "description": "川菜名菜，茄子軟嫩，醬汁香濃",
+    "difficulty": "中等",
+    "cooking_time": 20,
+    "servings": 3,
+    "steps": [
+      "茄子切條，泡鹽水避免變黑",
+      "蔥薑蒜切末",
+      "熱鍋下油，將茄子炸軟，撈起瀝油",
+      "留少許油，炒香豬絞肉",
+      "加入蔥薑蒜末和辣豆瓣醬爆香",
+      "倒入醬油、糖、醋調成的醬汁",
+      "加入茄子拌炒至收汁即完成"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=example10",
+    "image_url": null,
+    "ingredients": [
+      {"name": "茄子", "amount": "3根", "is_required": true},
+      {"name": "豬絞肉", "amount": "100g", "is_required": true},
+      {"name": "辣豆瓣醬", "amount": "2大匙", "is_required": true},
+      {"name": "蔥", "amount": "1根", "is_required": true},
+      {"name": "蒜頭", "amount": "3瓣", "is_required": true},
+      {"name": "薑", "amount": "10g", "is_required": true},
+      {"name": "醬油", "amount": "2大匙", "is_required": true},
+      {"name": "糖", "amount": "1大匙", "is_required": true},
+      {"name": "白醋", "amount": "1大匙", "is_required": true}
+    ]
+  },
+  {
+    "name": "蒜蓉蒸蝦",
+    "description": "清蒸海鮮，保留蝦子鮮甜，蒜香撲鼻",
+    "difficulty": "簡單",
+    "cooking_time": 15,
+    "servings": 2,
+    "steps": [
+      "蝦子去腸泥，洗淨排盤",
+      "蒜頭切末",
+      "熱鍋下油，小火炒香蒜末至金黃",
+      "加入醬油和少許糖調味",
+      "將蒜蓉醬淋在蝦子上",
+      "放入蒸鍋蒸 8 分鐘即完成"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=example11",
+    "image_url": null,
+    "ingredients": [
+      {"name": "蝦子", "amount": "300g", "is_required": true},
+      {"name": "蒜頭", "amount": "1頭", "is_required": true},
+      {"name": "醬油", "amount": "2大匙", "is_required": true},
+      {"name": "糖", "amount": "1茶匙", "is_required": true},
+      {"name": "蔥", "amount": "1根", "is_required": false}
+    ]
+  },
+  {
+    "name": "炒高麗菜",
+    "description": "簡單家常炒菜，清脆爽口",
+    "difficulty": "簡單",
+    "cooking_time": 8,
+    "servings": 3,
+    "steps": [
+      "高麗菜洗淨，手撕成片",
+      "蒜頭切片",
+      "熱鍋下油，爆香蒜片",
+      "加入高麗菜大火快炒",
+      "加鹽調味，炒至菜軟即完成"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=example12",
+    "image_url": null,
+    "ingredients": [
+      {"name": "高麗菜", "amount": "半顆", "is_required": true},
+      {"name": "蒜頭", "amount": "4瓣", "is_required": true},
+      {"name": "鹽", "amount": "適量", "is_required": true}
+    ]
+  },
+  {
+    "name": "蔥油雞",
+    "description": "雞肉鮮嫩，蔥油香氣迷人",
+    "difficulty": "中等",
+    "cooking_time": 35,
+    "servings": 3,
+    "steps": [
+      "雞腿整隻放入冷水，加薑片和蔥煮滾",
+      "轉小火煮約 20 分鐘至熟透",
+      "取出放入冰水中冰鎮",
+      "蔥切絲，薑切絲",
+      "熱鍋下香油，炒香蔥薑絲",
+      "雞肉切塊排盤，淋上蔥油即完成"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=example13",
+    "image_url": null,
+    "ingredients": [
+      {"name": "雞腿", "amount": "2隻", "is_required": true},
+      {"name": "蔥", "amount": "4根", "is_required": true},
+      {"name": "薑", "amount": "30g", "is_required": true},
+      {"name": "香油", "amount": "3大匙", "is_required": true}
+    ]
+  },
+  {
+    "name": "蒜泥蛤蜊",
+    "description": "快速海鮮料理，蒜香濃郁，蛤蜊鮮美",
+    "difficulty": "簡單",
+    "cooking_time": 10,
+    "servings": 2,
+    "steps": [
+      "蛤蜊吐沙洗淨",
+      "蒜頭切末、辣椒切段",
+      "熱鍋下油，爆香蒜末和辣椒",
+      "加入蛤蜊，倒入米酒",
+      "蓋鍋蓋燜煮至蛤蜊開口",
+      "撒上九層塔拌勻即完成"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=example14",
+    "image_url": null,
+    "ingredients": [
+      {"name": "蛤蜊", "amount": "500g", "is_required": true},
+      {"name": "蒜頭", "amount": "10瓣", "is_required": true},
+      {"name": "米酒", "amount": "50ml", "is_required": true},
+      {"name": "九層塔", "amount": "適量", "is_required": true},
+      {"name": "辣椒", "amount": "2根", "is_required": false}
+    ]
+  },
+  {
+    "name": "紅燒豆腐",
+    "description": "家常豆腐料理，醬汁濃郁下飯",
+    "difficulty": "簡單",
+    "cooking_time": 15,
+    "servings": 3,
+    "steps": [
+      "豆腐切塊，煎至兩面金黃",
+      "蔥蒜切末",
+      "鍋中留少許油，炒香蔥蒜末",
+      "加入醬油、糖、水煮滾",
+      "放入豆腐燜煮 5 分鐘",
+      "用太白粉水勾芡，撒上蔥花即完成"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=example15",
+    "image_url": null,
+    "ingredients": [
+      {"name": "豆腐", "amount": "1盒", "is_required": true},
+      {"name": "蔥", "amount": "2根", "is_required": true},
+      {"name": "蒜頭", "amount": "3瓣", "is_required": true},
+      {"name": "醬油", "amount": "3大匙", "is_required": true},
+      {"name": "糖", "amount": "1茶匙", "is_required": true},
+      {"name": "太白粉", "amount": "1大匙", "is_required": true}
+    ]
+  },
+  {
+    "name": "薑絲蛤蜊湯",
+    "description": "清甜鮮美的海鮮湯，暖心暖胃",
+    "difficulty": "簡單",
+    "cooking_time": 12,
+    "servings": 3,
+    "steps": [
+      "蛤蜊吐沙洗淨",
+      "薑切絲",
+      "鍋中加水煮滾，放入薑絲",
+      "加入蛤蜊煮至開口",
+      "加鹽調味，撒上蔥花即完成"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=example16",
+    "image_url": null,
+    "ingredients": [
+      {"name": "蛤蜊", "amount": "500g", "is_required": true},
+      {"name": "薑", "amount": "30g", "is_required": true},
+      {"name": "蔥", "amount": "1根", "is_required": false},
+      {"name": "鹽", "amount": "適量", "is_required": true}
+    ]
+  },
+  {
+    "name": "青椒炒肉絲",
+    "description": "經典家常小炒，色香味俱全",
+    "difficulty": "簡單",
+    "cooking_time": 15,
+    "servings": 2,
+    "steps": [
+      "豬里肌肉切絲，用醬油和太白粉醃製",
+      "青椒切絲",
+      "熱鍋下油，炒香肉絲至變色，盛起",
+      "同鍋炒青椒至軟",
+      "加入肉絲，用醬油調味拌炒即完成"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=example17",
+    "image_url": null,
+    "ingredients": [
+      {"name": "豬里肌肉", "amount": "200g", "is_required": true},
+      {"name": "青椒", "amount": "2顆", "is_required": true},
+      {"name": "醬油", "amount": "2大匙", "is_required": true},
+      {"name": "太白粉", "amount": "1茶匙", "is_required": true}
+    ]
+  },
+  {
+    "name": "蒸蛋",
+    "description": "滑嫩細緻的蒸蛋，老少咸宜",
+    "difficulty": "簡單",
+    "cooking_time": 15,
+    "servings": 2,
+    "steps": [
+      "雞蛋打散，加入等量的溫水",
+      "加少許鹽和香油拌勻",
+      "過濾蛋液去除氣泡",
+      "放入蒸鍋，蓋上盤子防止水滴",
+      "小火蒸 12 分鐘即完成",
+      "可淋上醬油提味"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=example18",
+    "image_url": null,
+    "ingredients": [
+      {"name": "雞蛋", "amount": "3顆", "is_required": true},
+      {"name": "鹽", "amount": "少許", "is_required": true},
+      {"name": "香油", "amount": "少許", "is_required": false},
+      {"name": "醬油", "amount": "適量", "is_required": false}
+    ]
+  },
+  {
+    "name": "絲瓜蛤蜊",
+    "description": "清甜爽口的家常料理，絲瓜和蛤蜊完美搭配",
+    "difficulty": "簡單",
+    "cooking_time": 15,
+    "servings": 3,
+    "steps": [
+      "絲瓜削皮切塊，蛤蜊吐沙洗淨",
+      "薑切片",
+      "熱鍋下油，爆香薑片",
+      "加入絲瓜翻炒",
+      "倒入少許水，放入蛤蜊",
+      "蓋鍋蓋燜煮至蛤蜊開口，加鹽調味即完成"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=example19",
+    "image_url": null,
+    "ingredients": [
+      {"name": "絲瓜", "amount": "2條", "is_required": true},
+      {"name": "蛤蜊", "amount": "300g", "is_required": true},
+      {"name": "薑", "amount": "20g", "is_required": true},
+      {"name": "鹽", "amount": "適量", "is_required": true}
+    ]
+  },
+  {
+    "name": "香菇雞湯",
+    "description": "營養滋補的家常湯品，香菇提升鮮味",
+    "difficulty": "簡單",
+    "cooking_time": 50,
+    "servings": 4,
+    "steps": [
+      "雞腿切塊，汆燙去血水",
+      "香菇泡軟，薑切片",
+      "將雞肉、香菇、薑片放入鍋中",
+      "加水淹過食材，大火煮滾",
+      "轉小火燉煮 40 分鐘",
+      "加鹽調味即完成"
+    ],
+    "youtube_url": "https://www.youtube.com/watch?v=example20",
+    "image_url": null,
+    "ingredients": [
+      {"name": "雞腿", "amount": "2隻", "is_required": true},
+      {"name": "香菇", "amount": "8朵", "is_required": true},
+      {"name": "薑", "amount": "30g", "is_required": true},
+      {"name": "鹽", "amount": "適量", "is_required": true}
+    ]
+  }
+]

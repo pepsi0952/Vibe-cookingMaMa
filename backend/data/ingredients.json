@@ -1,0 +1,322 @@
+[
+  {
+    "name": "高麗菜",
+    "category": "蔬菜",
+    "common_names": ["包心菜", "甘藍菜"]
+  },
+  {
+    "name": "空心菜",
+    "category": "蔬菜",
+    "common_names": ["蕹菜"]
+  },
+  {
+    "name": "青江菜",
+    "category": "蔬菜",
+    "common_names": ["小白菜"]
+  },
+  {
+    "name": "大白菜",
+    "category": "蔬菜",
+    "common_names": ["白菜"]
+  },
+  {
+    "name": "菠菜",
+    "category": "蔬菜",
+    "common_names": []
+  },
+  {
+    "name": "花椰菜",
+    "category": "蔬菜",
+    "common_names": ["白花菜"]
+  },
+  {
+    "name": "青花菜",
+    "category": "蔬菜",
+    "common_names": ["綠花椰菜"]
+  },
+  {
+    "name": "番茄",
+    "category": "蔬菜",
+    "common_names": ["蕃茄"]
+  },
+  {
+    "name": "馬鈴薯",
+    "category": "蔬菜",
+    "common_names": []
+  },
+  {
+    "name": "地瓜",
+    "category": "蔬菜",
+    "common_names": ["甘藷"]
+  },
+  {
+    "name": "紅蘿蔔",
+    "category": "蔬菜",
+    "common_names": ["胡蘿蔔"]
+  },
+  {
+    "name": "白蘿蔔",
+    "category": "蔬菜",
+    "common_names": ["菜頭"]
+  },
+  {
+    "name": "洋蔥",
+    "category": "蔬菜",
+    "common_names": []
+  },
+  {
+    "name": "蒜頭",
+    "category": "蔬菜",
+    "common_names": ["大蒜"]
+  },
+  {
+    "name": "薑",
+    "category": "蔬菜",
+    "common_names": ["生薑"]
+  },
+  {
+    "name": "蔥",
+    "category": "蔬菜",
+    "common_names": ["青蔥"]
+  },
+  {
+    "name": "辣椒",
+    "category": "蔬菜",
+    "common_names": []
+  },
+  {
+    "name": "玉米",
+    "category": "蔬菜",
+    "common_names": []
+  },
+  {
+    "name": "絲瓜",
+    "category": "蔬菜",
+    "common_names": []
+  },
+  {
+    "name": "苦瓜",
+    "category": "蔬菜",
+    "common_names": []
+  },
+  {
+    "name": "小黃瓜",
+    "category": "蔬菜",
+    "common_names": ["黃瓜"]
+  },
+  {
+    "name": "茄子",
+    "category": "蔬菜",
+    "common_names": []
+  },
+  {
+    "name": "青椒",
+    "category": "蔬菜",
+    "common_names": ["甜椒"]
+  },
+  {
+    "name": "芹菜",
+    "category": "蔬菜",
+    "common_names": []
+  },
+  {
+    "name": "九層塔",
+    "category": "蔬菜",
+    "common_names": ["羅勒"]
+  },
+  {
+    "name": "豬五花肉",
+    "category": "肉類",
+    "common_names": ["五花肉"]
+  },
+  {
+    "name": "豬里肌肉",
+    "category": "肉類",
+    "common_names": ["里肌肉"]
+  },
+  {
+    "name": "豬絞肉",
+    "category": "肉類",
+    "common_names": ["豬肉末"]
+  },
+  {
+    "name": "豬排",
+    "category": "肉類",
+    "common_names": ["豬肉排"]
+  },
+  {
+    "name": "雞腿",
+    "category": "肉類",
+    "common_names": ["雞腿肉"]
+  },
+  {
+    "name": "雞胸肉",
+    "category": "肉類",
+    "common_names": ["雞胸"]
+  },
+  {
+    "name": "雞翅",
+    "category": "肉類",
+    "common_names": ["雞翅膀"]
+  },
+  {
+    "name": "牛肉片",
+    "category": "肉類",
+    "common_names": []
+  },
+  {
+    "name": "牛腱",
+    "category": "肉類",
+    "common_names": []
+  },
+  {
+    "name": "牛絞肉",
+    "category": "肉類",
+    "common_names": []
+  },
+  {
+    "name": "蝦子",
+    "category": "海鮮",
+    "common_names": ["鮮蝦"]
+  },
+  {
+    "name": "蚵仔",
+    "category": "海鮮",
+    "common_names": ["牡蠣"]
+  },
+  {
+    "name": "蛤蜊",
+    "category": "海鮮",
+    "common_names": []
+  },
+  {
+    "name": "花枝",
+    "category": "海鮮",
+    "common_names": ["墨魚"]
+  },
+  {
+    "name": "魷魚",
+    "category": "海鮮",
+    "common_names": []
+  },
+  {
+    "name": "鯛魚",
+    "category": "海鮮",
+    "common_names": []
+  },
+  {
+    "name": "鮭魚",
+    "category": "海鮮",
+    "common_names": []
+  },
+  {
+    "name": "鱈魚",
+    "category": "海鮮",
+    "common_names": []
+  },
+  {
+    "name": "醬油",
+    "category": "調味料",
+    "common_names": []
+  },
+  {
+    "name": "米酒",
+    "category": "調味料",
+    "common_names": []
+  },
+  {
+    "name": "香油",
+    "category": "調味料",
+    "common_names": ["麻油"]
+  },
+  {
+    "name": "白醋",
+    "category": "調味料",
+    "common_names": []
+  },
+  {
+    "name": "糖",
+    "category": "調味料",
+    "common_names": ["砂糖"]
+  },
+  {
+    "name": "鹽",
+    "category": "調味料",
+    "common_names": []
+  },
+  {
+    "name": "胡椒粉",
+    "category": "調味料",
+    "common_names": []
+  },
+  {
+    "name": "辣豆瓣醬",
+    "category": "調味料",
+    "common_names": ["豆瓣醬"]
+  },
+  {
+    "name": "蠔油",
+    "category": "調味料",
+    "common_names": []
+  },
+  {
+    "name": "太白粉",
+    "category": "調味料",
+    "common_names": ["地瓜粉"]
+  },
+  {
+    "name": "番茄醬",
+    "category": "調味料",
+    "common_names": []
+  },
+  {
+    "name": "沙茶醬",
+    "category": "調味料",
+    "common_names": []
+  },
+  {
+    "name": "雞蛋",
+    "category": "其他",
+    "common_names": ["蛋"]
+  },
+  {
+    "name": "豆腐",
+    "category": "其他",
+    "common_names": []
+  },
+  {
+    "name": "豆芽菜",
+    "category": "其他",
+    "common_names": []
+  },
+  {
+    "name": "木耳",
+    "category": "其他",
+    "common_names": []
+  },
+  {
+    "name": "香菇",
+    "category": "其他",
+    "common_names": []
+  },
+  {
+    "name": "花生",
+    "category": "其他",
+    "common_names": []
+  },
+  {
+    "name": "白米",
+    "category": "主食",
+    "common_names": ["米"]
+  },
+  {
+    "name": "麵條",
+    "category": "主食",
+    "common_names": []
+  },
+  {
+    "name": "冬粉",
+    "category": "主食",
+    "common_names": []
+  }
+]
